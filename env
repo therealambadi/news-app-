@@ -1,0 +1,52 @@
+# Supabase
+NEXT_PUBLIC_SUPABASE_URL=https://tzzxbawijikftjtggdqq.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR6enhiYXdpamlrZnRqdGdnZHFxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTQxMTUxMDYsImV4cCI6MjA2OTY5MTEwNn0.OY8ZCqRHqxEnepyFerNVL7eG_LjlfhBGOLMyNkiEbmU
+SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR6enhiYXdpamlrZnRqdGdnZHFxIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1NDExNTEwNiwiZXhwIjoyMDY5NjkxMTA2fQ.9b1wodpnYImV5K2gMsgdl3Uh6h5NHCTOPPdj2XXoCB8
+
+# OpenAI
+OPENAI_API_KEY=your-openai-api-key
+
+# OpenAI API
+OPENAI_API_KEY=your-openai-api-key
+
+# News API Integrations (examples)
+NEWSAPI_KEY=f817294b771d4bcab70677703f6da342
+GNEWS_API_KEY=64509d1234f6e17f66c2e1398120d29d
+NYT_API_KEY=3JZ8wOZreEEk8D9tGjACv5cd9HVQbOnI
+GUARDIAN_API_KEY=0f5b1900-8a12-415c-834a-42836c6f5250
+
+# Platform/Backend
+JWT_SECRET=your-jwt-secret
+NEXT_PUBLIC_BASE_URL=http://localhost:3000
+
+# Email/Notification Providers (examples)
+SENDGRID_API_KEY=your-sendgrid-api-key
+SENDGRID_FROM_EMAIL=noreply@briefly.com
+RESEND_API_KEY=your-resend-api-key
+
+# Cron Jobs
+CRON_SECRET=your-super-secret-cron-key-here
+
+# Application Configuration
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+NEXT_PUBLIC_APP_NAME=Briefly
+NODE_ENV=development
+
+# Rate Limiting
+RATE_LIMIT_WINDOW_MS=900000  # 15 minutes
+RATE_LIMIT_MAX_REQUESTS=100  # 100 requests per window
+
+# AI Configuration
+AI_SUMMARY_LENGTH_TLDR=50
+AI_SUMMARY_LENGTH_MEDIUM=200
+AI_SUMMARY_LENGTH_DETAILED=600
+AI_MAX_TOKENS=4000
+AI_TEMPERATURE=0.7
+
+# Content Configuration
+MAX_ARTICLES_PER_PAGE=20
+TRENDING_TOPICS_LIMIT=10
+DIGEST_MAX_ARTICLES=7
+NOTIFICATION_BATCH_SIZE=50
+
+
